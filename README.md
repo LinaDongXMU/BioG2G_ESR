@@ -148,4 +148,4 @@ High Confidence: Candidates where the structural template matches the query reac
 Medium Confidence: Candidates with high fingerprint similarity but where the specific template match is weaker or not applicable.
 
 ## 4. Citation
-DOI: [10.1039/D6SC04187F](https://doi.org/10.1039/D6SC04187F)
+L. Dong, L. Yao, Y. Yang, Y. Gao, Z. Jiang and B. Wang, Chem. Sci., 2026, DOI: 10.1039/d6sc04187f.
