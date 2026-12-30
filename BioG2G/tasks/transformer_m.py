@@ -1,7 +1,6 @@
-# Copyright (c) DP Techonology, Inc. and its affiliates.
-#
 # This source code is licensed under the MIT license found in the
 # LICENSE file in the root directory of this source tree.
+
 from unimol import __version__
 from unicore import distributed_utils
 from BioG2G.utils import save_config
