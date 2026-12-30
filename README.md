@@ -148,4 +148,4 @@ High Confidence: Candidates where the structural template matches the query reac
 Medium Confidence: Candidates with high fingerprint similarity but where the specific template match is weaker or not applicable.
 
 ## 4. Citation
-L. Dong, L. Yao, Y. Yang, Y. Gao, Z. Jiang and B. Wang, Chem. Sci., 2026, DOI: 10.1039/d6sc04187f.
+Dong, L.; Yao, L.; Yang, Y.; Gao, Y.; Jiang, Z.; Wang, B., Enhancing biocatalytic retrosynthesis with a graph-to-graph model. Chem. Sci. 2026, 17, 20461-20476.
