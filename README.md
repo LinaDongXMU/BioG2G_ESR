@@ -18,8 +18,8 @@ Linux (tested on Ubuntu)
 
 We recommend creating a dedicated conda environment for BioG2G.
 ```
-conda create --name BioG2G_ESR python=3.8
-conda activate BioG2G_ESR
+conda create --name BioG2G_ESR-Stereo python=3.8
+conda activate BioG2G_ESR-Stereo
 ```
 Install PyTorch 2.0 with CUDA 11.8:
 ```
